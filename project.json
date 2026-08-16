@@ -1,0 +1,17 @@
+{
+  "number": 428,
+  "name": "consultancy-lead-optimizer",
+  "title": "Consultancy Lead Optimizer",
+  "niche": "B2B consultancy lead qualification",
+  "target_user": "consultants",
+  "primary_skill": "TypeScript ranking",
+  "secondary_skills": "Optimizer, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "choose a better allocation or sequence under constraints for B2B consultancy lead qualification.",
+  "input_data": "items, costs, and constraints",
+  "expected_output": "recommended allocation and tradeoffs",
+  "uniqueness": "Domain consultancy-lead addresses B2B consultancy lead qualification; workflow optimizer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 43,
+  "workflow_index": 8
+}
